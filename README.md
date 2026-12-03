@@ -17,6 +17,7 @@
 ## 🚀 Sobre o projeto
 
 O **Foooly** é um aplicativo de música em que artistas independentes e seus usuários possam enviar músicas e ouvir gratuitamente.
+- 📱 **[NOVO] Aplicativo nativo pra android**
 
 ---
 
@@ -36,8 +37,15 @@ O **Foooly** é um aplicativo de música em que artistas independentes e seus us
 - 🎨 **CSS3**
 - 🧠 **JavaScript**
 - 🎵 **Web Audio API**
-- 🖥️ **Electron** (versão desktop)
+- 🖥️ **Electron**
+- 📱 **React Native com Expo**
 - 🔌 Integrações com APIs externas
+
+---
+
+## 💝 DOAÇÃO
+### Contribua doando para o projeto e ajude com qualquer quantia!
+### [Doar agora](https://foooly.com/doar)
 
 ---
 
