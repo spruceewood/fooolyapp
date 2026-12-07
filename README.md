@@ -14,6 +14,12 @@
 
 ---
 
+# 🔔 **Atualização importante!**
+Agora o Foooly possui um aplicativo nativo android e não mais o PWA (Progressive Web Apps) que ainda estará disponível caso o aplicativo original não funcione corretamente no seu dispositivo.
+### [🔍 Baixar Foooly PWA](https://github.com/spruceewood/fooolyapp/releases/tag/PWA)
+
+---
+
 ## 🚀 Sobre o projeto
 
 O **Foooly** é um aplicativo de música em que artistas independentes e seus usuários possam enviar músicas e ouvir gratuitamente.
