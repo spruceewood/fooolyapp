@@ -16,7 +16,12 @@
 
 # 🔔 **Atualização importante!**
 Agora o Foooly possui um aplicativo nativo android e não mais o PWA (Progressive Web Apps) que ainda estará disponível caso o aplicativo original não funcione corretamente no seu dispositivo.
-### [🔍 Baixar Foooly PWA](https://github.com/spruceewood/fooolyapp/releases/tag/PWA)
+
+---
+
+### [📱 Baixar Foooly para Android](https://github.com/spruceewood/fooolyapp/releases/download/v1.0.1/Foooly_v1.0.1.apk)
+### [🔍 Baixar Foooly PWA](https://github.com/spruceewood/fooolyapp/releases/download/PWA/Foooly_PWA.apk)
+### [🖥️ Baixar Foooly pra PC](https://github.com/spruceewood/fooolyapp/releases/download/2026.12.2/Foooly.Setup.1.1.0.exe)
 
 ---
 
